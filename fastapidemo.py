@@ -8,7 +8,7 @@ POSTS: list[dict] = [
 
 
 @api.get("/")
-def apiresult():
+def home():
     return {"message": "hello world!!"}
 
 
